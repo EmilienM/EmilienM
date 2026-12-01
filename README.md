@@ -25,7 +25,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/lately-dark.svg">
-  <img alt="Lately, over the last 6 weeks: openclaw/openclaw-enterprise, 24 active days (1 commit · 27 PRs · 18 reviews · 10 issues); ai-openshell/openshell, 23 active days (16 commits · 22 PRs · 54 reviews · 28 issues); Agentic CI, 16 active days (30 commits · 17 PRs · 71 reviews)" src="assets/lately-light.svg" width="860">
+  <img alt="Lately, over the last 6 weeks: openclaw/openclaw-enterprise, 25 active days (2 commits · 33 PRs · 21 reviews · 12 issues); ai-openshell/openshell, 24 active days (18 commits · 22 PRs · 57 reviews · 28 issues); Agentic CI, 16 active days (31 commits · 17 PRs · 68 reviews)" src="assets/lately-light.svg" width="860">
 </picture>
 </p>
 
@@ -45,17 +45,17 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="GitHub at a glance: 10,348 contributions, 3,725 commits, 2,096 pull requests, 1,532 code reviews, 374 issues, 243 repositories contributed to" src="assets/stats-light.svg" width="420">
+  <img alt="GitHub at a glance: 10,488 contributions, 3,828 commits, 2,107 pull requests, 1,543 code reviews, 376 issues, 244 repositories contributed to" src="assets/stats-light.svg" width="420">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img alt="Top languages by commits: Python 30%, Shell 24%, Go 20%, HTML 11%, Jinja 6%" src="assets/languages-light.svg" width="420">
+  <img alt="Top languages by commits: Python 30%, Shell 23%, Go 20%, HTML 11%, Jinja 6%" src="assets/languages-light.svg" width="420">
 </picture>
 </p>
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/years-dark.svg">
-  <img alt="Contributions per year from 2012 to 2026, peaking at 4,436 in 2026" src="assets/years-light.svg" width="860">
+  <img alt="Contributions per year from 2012 to 2026, peaking at 4,496 in 2026" src="assets/years-light.svg" width="860">
 </picture>
 </p>
 
@@ -64,8 +64,8 @@
 
 | Year | Contributions | Commits | Pull requests | Code reviews | Issues |
 |---:|---:|---:|---:|---:|---:|
-| 2026 (YTD) | 4,436 | 933 | 469 | 738 | 180 |
-| 2025 | 1,403 | 516 | 227 | 212 | 46 |
+| 2026 (YTD) | 4,496 | 1,036 | 480 | 749 | 182 |
+| 2025 | 1,483 | 516 | 227 | 212 | 46 |
 | 2024 | 1,182 | 517 | 334 | 266 | 39 |
 | 2023 | 840 | 410 | 246 | 144 | 19 |
 | 2022 | 626 | 349 | 206 | 48 | 8 |
@@ -79,17 +79,17 @@
 | 2014 | 75 | 2 | 63 | 0 | 10 |
 | 2013 | 15 | 7 | 5 | 0 | 3 |
 | 2012 | 2 | 0 | 0 | 0 | 1 |
-| **Total** | **10,348** | **3,725** | **2,096** | **1,532** | **374** |
+| **Total** | **10,488** | **3,828** | **2,107** | **1,543** | **376** |
 
 | Language | Share of commits |
 |---|---:|
 | Python | 30% |
-| Shell | 24% |
+| Shell | 23% |
 | Go | 20% |
 | HTML | 11% |
 | Jinja | 6% |
 
 </details>
 
-<sub>Cards regenerated daily by [a GitHub Action](.github/workflows/update-stats.yml). Last update: 2026-11-30.</sub>
+<sub>Cards regenerated daily by [a GitHub Action](.github/workflows/update-stats.yml). Last update: 2026-12-01.</sub>
 <!-- stats:end -->
