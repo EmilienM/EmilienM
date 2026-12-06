@@ -25,7 +25,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/lately-dark.svg">
-  <img alt="Lately, over the last 6 weeks: openclaw/openclaw-enterprise, 27 active days (2 commits · 37 PRs · 25 reviews · 14 issues); ai-openshell/openshell, 24 active days (18 commits · 24 PRs · 52 reviews · 27 issues); Agentic CI, 17 active days (33 commits · 18 PRs · 74 reviews)" src="assets/lately-light.svg" width="860">
+  <img alt="Lately, over the last 6 weeks: openclaw/openclaw-enterprise, 28 active days (2 commits · 37 PRs · 26 reviews · 14 issues); ai-openshell/openshell, 23 active days (18 commits · 24 PRs · 49 reviews · 27 issues); Agentic CI, 19 active days (34 commits · 18 PRs · 75 reviews)" src="assets/lately-light.svg" width="860">
 </picture>
 </p>
 
@@ -45,7 +45,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="GitHub at a glance: 10,634 contributions, 3,837 commits, 2,119 pull requests, 1,562 code reviews, 381 issues, 245 repositories contributed to" src="assets/stats-light.svg" width="420">
+  <img alt="GitHub at a glance: 10,648 contributions, 3,839 commits, 2,119 pull requests, 1,564 code reviews, 381 issues, 245 repositories contributed to" src="assets/stats-light.svg" width="420">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
@@ -55,7 +55,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/years-dark.svg">
-  <img alt="Contributions per year from 2012 to 2026, peaking at 4,642 in 2026" src="assets/years-light.svg" width="860">
+  <img alt="Contributions per year from 2012 to 2026, peaking at 4,656 in 2026" src="assets/years-light.svg" width="860">
 </picture>
 </p>
 
@@ -64,7 +64,7 @@
 
 | Year | Contributions | Commits | Pull requests | Code reviews | Issues |
 |---:|---:|---:|---:|---:|---:|
-| 2026 (YTD) | 4,642 | 1,045 | 492 | 768 | 187 |
+| 2026 (YTD) | 4,656 | 1,047 | 492 | 770 | 187 |
 | 2025 | 1,483 | 516 | 227 | 212 | 46 |
 | 2024 | 1,182 | 517 | 334 | 266 | 39 |
 | 2023 | 840 | 410 | 246 | 144 | 19 |
@@ -79,7 +79,7 @@
 | 2014 | 75 | 2 | 63 | 0 | 10 |
 | 2013 | 15 | 7 | 5 | 0 | 3 |
 | 2012 | 2 | 0 | 0 | 0 | 1 |
-| **Total** | **10,634** | **3,837** | **2,119** | **1,562** | **381** |
+| **Total** | **10,648** | **3,839** | **2,119** | **1,564** | **381** |
 
 | Language | Share of commits |
 |---|---:|
@@ -91,5 +91,5 @@
 
 </details>
 
-<sub>Cards regenerated daily by [a GitHub Action](.github/workflows/update-stats.yml). Last update: 2026-12-05.</sub>
+<sub>Cards regenerated daily by [a GitHub Action](.github/workflows/update-stats.yml). Last update: 2026-12-06.</sub>
 <!-- stats:end -->
