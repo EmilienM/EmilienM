@@ -25,11 +25,11 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/lately-dark.svg">
-  <img alt="Lately, over the last 6 weeks: openclaw/openclaw-enterprise, 29 active days (8 commits · 53 PRs · 31 reviews · 20 issues); ai-openshell/openshell, 23 active days (18 commits · 26 PRs · 45 reviews · 28 issues); Agentic CI, 21 active days (42 commits · 20 PRs · 88 reviews)" src="assets/lately-light.svg" width="860">
+  <img alt="Lately, over the last 6 weeks: openclaw/openclaw-enterprise, 29 active days (8 commits · 55 PRs · 34 reviews · 20 issues); Agentic CI, 22 active days (43 commits · 21 PRs · 93 reviews); ai-openshell/openshell, 22 active days (18 commits · 26 PRs · 44 reviews · 28 issues)" src="assets/lately-light.svg" width="860">
 </picture>
 </p>
 
-<sub>Repos: [openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise) · [ai-openshell/openshell](https://github.com/ai-openshell/openshell) · [opendatahub-io/agentic-ci](https://github.com/opendatahub-io/agentic-ci)</sub>
+<sub>Repos: [openclaw/openclaw-enterprise](https://github.com/openclaw/openclaw-enterprise) · [opendatahub-io/agentic-ci](https://github.com/opendatahub-io/agentic-ci) · [ai-openshell/openshell](https://github.com/ai-openshell/openshell)</sub>
 <!-- lately:end -->
 
 ### Tools of the trade
@@ -45,7 +45,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="GitHub at a glance: 10,900 contributions, 3,855 commits, 2,143 pull requests, 1,597 code reviews, 389 issues, 245 repositories contributed to" src="assets/stats-light.svg" width="420">
+  <img alt="GitHub at a glance: 10,974 contributions, 3,856 commits, 2,146 pull requests, 1,606 code reviews, 389 issues, 245 repositories contributed to" src="assets/stats-light.svg" width="420">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
@@ -55,7 +55,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/years-dark.svg">
-  <img alt="Contributions per year from 2012 to 2026, peaking at 4,908 in 2026" src="assets/years-light.svg" width="860">
+  <img alt="Contributions per year from 2012 to 2026, peaking at 4,982 in 2026" src="assets/years-light.svg" width="860">
 </picture>
 </p>
 
@@ -64,7 +64,7 @@
 
 | Year | Contributions | Commits | Pull requests | Code reviews | Issues |
 |---:|---:|---:|---:|---:|---:|
-| 2026 (YTD) | 4,908 | 1,063 | 516 | 803 | 195 |
+| 2026 (YTD) | 4,982 | 1,064 | 519 | 812 | 195 |
 | 2025 | 1,483 | 516 | 227 | 212 | 46 |
 | 2024 | 1,182 | 517 | 334 | 266 | 39 |
 | 2023 | 840 | 410 | 246 | 144 | 19 |
@@ -79,7 +79,7 @@
 | 2014 | 75 | 2 | 63 | 0 | 10 |
 | 2013 | 15 | 7 | 5 | 0 | 3 |
 | 2012 | 2 | 0 | 0 | 0 | 1 |
-| **Total** | **10,900** | **3,855** | **2,143** | **1,597** | **389** |
+| **Total** | **10,974** | **3,856** | **2,146** | **1,606** | **389** |
 
 | Language | Share of commits |
 |---|---:|
@@ -91,5 +91,5 @@
 
 </details>
 
-<sub>Cards regenerated daily by [a GitHub Action](.github/workflows/update-stats.yml). Last update: 2026-12-10.</sub>
+<sub>Cards regenerated daily by [a GitHub Action](.github/workflows/update-stats.yml). Last update: 2026-12-11.</sub>
 <!-- stats:end -->
