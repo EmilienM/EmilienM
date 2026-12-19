@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="280" viewBox="0 0 860 280" role="img" aria-labelledby="title">
-<title id="title">Contributions per year from 2012 to 2026, peaking at 5,332 in 2026</title>
+<title id="title">Contributions per year from 2012 to 2026, peaking at 5,346 in 2026</title>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
 .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -29,13 +29,13 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <text class="num" x="347.1" y="254" font-size="11" text-anchor="middle" fill="#6f6d68">2017</text>
 <text class="num" x="398.5" y="254" font-size="11" text-anchor="middle" fill="#6f6d68">2018</text><g transform="translate(398.5 236)"><path class="grow-y" style="animation-delay:300ms" d="M-12.0,0 V-0.0 A2.1,2.1 0 0 1 -9.9,-2.1 H9.9 A2.1,2.1 0 0 1 12.0,-0.0 V0 Z" fill="#2a78d6"/></g>
 <text class="num" x="450.0" y="254" font-size="11" text-anchor="middle" fill="#6f6d68">2019</text><g transform="translate(450.0 236)"><path class="grow-y" style="animation-delay:350ms" d="M-12.0,0 V-0.0 A1.3,1.3 0 0 1 -10.7,-1.3 H10.7 A1.3,1.3 0 0 1 12.0,-0.0 V0 Z" fill="#2a78d6"/></g>
-<text class="num" x="501.5" y="254" font-size="11" text-anchor="middle" fill="#6f6d68">2020</text><g transform="translate(501.5 236)"><path class="grow-y" style="animation-delay:400ms" d="M-12.0,0 V0.0 A3.0,3.0 0 0 1 -9.0,-3.0 H9.0 A3.0,3.0 0 0 1 12.0,0.0 V0 Z" fill="#2a78d6"/></g>
+<text class="num" x="501.5" y="254" font-size="11" text-anchor="middle" fill="#6f6d68">2020</text><g transform="translate(501.5 236)"><path class="grow-y" style="animation-delay:400ms" d="M-12.0,0 V-0.0 A2.9,2.9 0 0 1 -9.1,-2.9 H9.1 A2.9,2.9 0 0 1 12.0,-0.0 V0 Z" fill="#2a78d6"/></g>
 <text class="num" x="552.9" y="254" font-size="11" text-anchor="middle" fill="#6f6d68">2021</text><g transform="translate(552.9 236)"><path class="grow-y" style="animation-delay:450ms" d="M-12.0,0 V-19.3 A4,4 0 0 1 -8.0,-23.3 H8.0 A4,4 0 0 1 12.0,-19.3 V0 Z" fill="#2a78d6"/></g>
 <text class="num" x="604.4" y="254" font-size="11" text-anchor="middle" fill="#6f6d68">2022</text><g transform="translate(604.4 236)"><path class="grow-y" style="animation-delay:500ms" d="M-12.0,0 V-11.4 A4,4 0 0 1 -8.0,-15.4 H8.0 A4,4 0 0 1 12.0,-11.4 V0 Z" fill="#2a78d6"/></g>
 <text class="num" x="655.9" y="254" font-size="11" text-anchor="middle" fill="#6f6d68">2023</text><g transform="translate(655.9 236)"><path class="grow-y" style="animation-delay:550ms" d="M-12.0,0 V-16.7 A4,4 0 0 1 -8.0,-20.7 H8.0 A4,4 0 0 1 12.0,-16.7 V0 Z" fill="#2a78d6"/></g>
 <text class="num" x="707.3" y="254" font-size="11" text-anchor="middle" fill="#6f6d68">2024</text><g transform="translate(707.3 236)"><path class="grow-y" style="animation-delay:600ms" d="M-12.0,0 V-25.2 A4,4 0 0 1 -8.0,-29.2 H8.0 A4,4 0 0 1 12.0,-25.2 V0 Z" fill="#2a78d6"/></g>
 <text class="num" x="758.8" y="254" font-size="11" text-anchor="middle" fill="#6f6d68">2025</text><g transform="translate(758.8 236)"><path class="grow-y" style="animation-delay:650ms" d="M-12.0,0 V-32.6 A4,4 0 0 1 -8.0,-36.6 H8.0 A4,4 0 0 1 12.0,-32.6 V0 Z" fill="#2a78d6"/></g>
-<text class="num" x="810.3" y="254" font-size="11" text-anchor="middle" fill="#6f6d68">2026</text><g transform="translate(810.3 236)"><path class="grow-y" style="animation-delay:700ms" d="M-12.0,0 V-127.5 A4,4 0 0 1 -8.0,-131.5 H8.0 A4,4 0 0 1 12.0,-127.5 V0 Z" fill="#2a78d6"/></g><text class="fade num" style="animation-delay:900ms" x="810.3" y="96.5" font-size="12" font-weight="600" text-anchor="middle" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="4" paint-order="stroke">5,332</text>
+<text class="num" x="810.3" y="254" font-size="11" text-anchor="middle" fill="#6f6d68">2026</text><g transform="translate(810.3 236)"><path class="grow-y" style="animation-delay:700ms" d="M-12.0,0 V-127.9 A4,4 0 0 1 -8.0,-131.9 H8.0 A4,4 0 0 1 12.0,-127.9 V0 Z" fill="#2a78d6"/></g><text class="fade num" style="animation-delay:900ms" x="810.3" y="96.1" font-size="12" font-weight="600" text-anchor="middle" fill="#0b0b0b" stroke="#fcfcfb" stroke-width="4" paint-order="stroke">5,346</text>
 <path d="M71.7,208.3 V202.3 H468.0 V208.3" fill="none" stroke="#c3c2b7"/><text x="269.9" y="195.3" font-size="11" text-anchor="middle" fill="#52514e" stroke="#fcfcfb" stroke-width="4" paint-order="stroke">OpenStack years: most of the work lived on Gerrit</text>
 
 </svg>
